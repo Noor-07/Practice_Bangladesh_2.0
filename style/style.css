@@ -1,0 +1,110 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  margin: 25px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container {
+  max-width: 1400px;
+  margin: auto;
+}
+/* nav : Bangladesh 2.0 */
+.container .text {
+  color: rgba(14, 14, 14, 1);
+  font-size: 20px;
+
+  font-family: Fira Sans;
+  font-style: Bold;
+  font-size: 32px;
+  font-weight: 700;
+}
+/* My Common Class*/
+.my-btn {
+  border-radius: 8px;
+  padding: 15px 30px 15px 30px;
+  font-family: "Fira Sans", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #006a50;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgba(0, 106, 80, 1);
+}
+/* Shift + Alt + A for comment shortcut */
+/* Hero Styling */
+.hero-parent {
+  display: flex;
+  justify-content: space-between;
+  gap: 64px;
+  background-color: rgba(198, 228, 214, 1);
+  border-radius: 24px;
+  align-items: center;
+  padding: 80px 100px 80px 100px;
+  margin: auto;
+}
+.hero-text {
+  color: rgba(14, 14, 14, 0.5);
+  font-size: 24px;
+  /* font-weight: 600; */
+  font-family: Fira Sans;
+}
+.hero-parent p {
+  color: rgba(14, 14, 14, 1);
+  font-size: 56px;
+  font-weight: 700;
+  font-family: Fira Sans;
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+.hero-parent .my-btn {
+  padding: 17px 34px;
+  background-color: rgba(0, 106, 80, 1);
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+/* Pillar Of Bangladesh */
+.pillars-of-bd-parent {
+  margin: 80px auto;
+}
+
+.pillars-text h2 {
+  color: rgba(14, 14, 14, 1);
+  font-size: 20px;
+  /* margin: 30px; */
+  font-family: Fira Sans;
+  font-style: Bold;
+  font-size: 32px;
+  font-weight: 700;
+}
+.pillars-card {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+  margin: 32px auto;
+}
+.pillars-card .card {
+  border: 1px solid rgba(14, 14, 14, 0.15);
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 24px;
+}
+.pillars-card h3 {
+  color: rgba(14, 14, 14, 0.8);
+  font-style: Bold;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.pillars-card p {
+  color: rgba(14, 14, 14, 0.7);
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+}
